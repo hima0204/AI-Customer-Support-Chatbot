@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartServe AI</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Inter, Arial, sans-serif;
+}
+
+body{
+height:100vh;
+background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.chat-wrapper{
+width:900px;
+height:650px;
+background:white;
+border-radius:24px;
+box-shadow:0 25px 60px rgba(0,0,0,0.35);
+display:flex;
+overflow:hidden;
+}
+
+.sidebar{
+width:260px;
+background:linear-gradient(180deg,#2563eb,#1d4ed8);
+color:white;
+padding:30px 22px;
+display:flex;
+flex-direction:column;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+margin-bottom:10px;
+}
+
+.tag{
+font-size:15px;
+opacity:0.9;
+margin-bottom:35px;
+}
+
+.card{
+background:rgba(255,255,255,0.12);
+padding:16px;
+border-radius:18px;
+line-height:1.6;
+font-size:14px;
+}
+
+.main{
+flex:1;
+display:flex;
+flex-direction:column;
+background:#f8fafc;
+}
+
+.topbar{
+padding:20px 28px;
+font-size:28px;
+font-weight:700;
+color:#111827;
+border-bottom:1px solid #eef2f7;
+background:white;
+}
+
+#chat{
+flex:1;
+padding:28px;
+overflow-y:auto;
+background:#f9fafb;
+}
+
+.message{
+max-width:72%;
+padding:16px 20px;
+border-radius:22px;
+margin-bottom:16px;
+line-height:1.6;
+font-size:17px;
+box-shadow:0 4px 10px rgba(0,0,0,0.03);
+}
+
+.user{
+background:#2563eb;
+color:white;
+margin-left:auto;
+border-bottom-right-radius:6px;
+}
+
+.bot{
+background:white;
+color:#111827;
+border:1px solid #eef2f7;
+border-bottom-left-radius:8px;
+}
+
+.input-area{
+padding:18px;
+display:flex;
+gap:12px;
+background:white;
+border-top:1px solid #e5e7eb;
+}
+
+input{
+flex:1;
+padding:16px 20px;
+border-radius:35px;
+border:1px solid #dbe3ea;
+font-size:17px;
+outline:none;
+background:white;
+}
+
+input:focus{
+border-color:#2563eb;
+}
+
+button{
+padding:14px 24px;
+border:none;
+border-radius:30px;
+background:#2563eb;
+color:white;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="chat-wrapper">
+
+<div class="sidebar">
+<div class="logo">AI Bot</div>
+<div class="tag">Customer Support Assistant</div>
+
+<div class="card">
+✔ Product Guidance<br>
+✔ Pricing Help<br>
+✔ Services Info<br>
+✔ Smart Responses
+</div>
+</div>
+
+<div class="main">
+
+<div class="topbar">
+How can I help you today?
+</div>
+
+<div id="chat">
+<div class="message bot">Hello 👋 Ask me anything about products, pricing, services or support.</div>
+</div>
+
+<div class="input-area">
+<input type="text" id="message" placeholder="Type your question..." onkeydown="if(event.key==='Enter')sendMessage()">
+<button onclick="sendMessage()">Send</button>
+</div>
+
+</div>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

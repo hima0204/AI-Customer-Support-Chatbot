@@ -1,0 +1,56 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey"],
+      "responses": [
+        "Hello! How can I help you today?"
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": [
+        "working hours",
+        "timings",
+        "when are you open",
+        "store hours",
+        "opening time"
+      ],
+      "responses": [
+        "We are open from 9 AM to 6 PM Monday to Friday."
+      ]
+    },
+    {
+      "tag": "services",
+      "patterns": [
+        "services",
+        "what services do you offer",
+        "tell me about services",
+        "what can you do",
+        "customer support help"
+      ],
+      "responses": [
+        "We offer customer support, product guidance, complaint resolution, and order assistance."
+      ]
+    },
+    {
+      "tag": "products",
+      "patterns": [
+        "products",
+        "what do you sell",
+        "what products do you have",
+        "items available"
+      ],
+      "responses": [
+        "We provide electronics, accessories, and customer support related products."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye"],
+      "responses": [
+        "Goodbye! Have a great day."
+      ]
+    }
+  ]
+}
